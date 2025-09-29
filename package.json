@@ -1,0 +1,15 @@
+{
+  "name": "autism-kids-fruit-friends",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fruit Friends - Learn & Play (React via CDN)",
+  "scripts": {
+    "start": "live-server --port=5500 --open=index.html",
+    "serve": "live-server --port=5500 --open=index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
+
+
